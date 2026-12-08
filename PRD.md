@@ -1,8 +1,8 @@
-# PRD: Open Up (working title)
+# PRD: Open Up
 
 *A guided journal for anyone who finds it hard to put feelings into words.*
 
-> **Status:** reviewed by the author. Still open: the app's final name (working title: Open Up).
+> **Status:** reviewed by the author. All decisions made.
 
 ---
 
@@ -173,11 +173,11 @@ It is built as an installable web app (PWA), so it works on a phone and on a lap
 | T7 | Test users of different ages and backgrounds find the questions clear and not assumptive (ask 2–3 people outside your own circle). |
 | T8 | With a PIN set, the journal is hidden after reopening the app; the right PIN unlocks it, a wrong one doesn't, and "Need to talk?" still works while locked. |
 
-## 12. Decisions and open questions
+## 12. Decisions
 
 | Question | Decision |
 |----------|----------|
-| What will the app be called? | **Open.** Working title "Open Up" until decided. |
+| What will the app be called? | **Open Up.** |
 | PIN lock for shared devices? | **Yes, built** (N8): a privacy screen, not encryption. |
 | Which countries' support contacts? | **Finland only** for the first version. |
 | Next feature to build? | **Other languages** (N7). |

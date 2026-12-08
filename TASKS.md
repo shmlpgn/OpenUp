@@ -31,7 +31,7 @@ Development checklist, mapped to [PRD.md](PRD.md).
 
 ## Before the workshop / presentation (author)
 
-- [x] Fill in the **[YOU]** parts of PRD.md (audience reason, stack, decisions). Still open: the app's name.
+- [x] Fill in the **[YOU]** parts of PRD.md (audience reason, stack, decisions). Name decided: Open Up.
 - [ ] Rewrite the questions in `docs/questions.js` in your own words (5–8 per group).
 - [ ] Re-check the support contacts in `docs/app.js` (see README).
 - [x] Make `diagram.png`: the user flow from PRD section 6 (also `diagram.pdf`, and `diagram.drawio` to edit in draw.io).
